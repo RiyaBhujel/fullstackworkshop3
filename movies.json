@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "3",
+      "title": "Dune",
+      "year": 2020,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "f255",
+      "title": "Titanic",
+      "genre": "Romance",
+      "year": 1997
+    }
+  ]
+}
